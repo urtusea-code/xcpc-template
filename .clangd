@@ -1,2 +1,5 @@
 CompileFlags:
-  Add: [-std=c++20, -Wall, -fexperimental-new-constant-interpreter]
+  Add: [
+    -std=c++20,
+    -include, /home/urtusea/xcpc-template/lib.hpp
+  ]

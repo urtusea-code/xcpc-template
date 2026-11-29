@@ -3,8 +3,15 @@
 disjoint_union_set.hpp
 - ✅ [submisson](https://atcoder.jp/contests/practice2/submissions/81119099)
 
+disjoint_union_set_rollback.hpp
+- ✅ [submisson](https://judge.yosupo.jp/submission/420350)
+- ✅ [submisson](https://www.luogu.com.cn/record/312916761)
+
 segment_tree_lazy.hpp
 - ✅ [submisson](https://atcoder.jp/contests/practice2/submissions/81119641)
+
+segment_tree_divide.hpp
+- ✅ [submisson](https://www.luogu.com.cn/record/312916761)
 
 ## Polynomial
 

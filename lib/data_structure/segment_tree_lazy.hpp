@@ -1,12 +1,9 @@
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-using u64 = unsigned long long;
-
 template <class meta>
 struct segment_tree {
     vector<meta> data;
+    
     segment_tree(int _n = 1) : data(4 << __lg(_n)) {}
+    
     inline int lson(int p) { return p * 2 + 1; }
     inline int rson(int p) { return p * 2 + 2; }
     void push(int p, int l, int r) {

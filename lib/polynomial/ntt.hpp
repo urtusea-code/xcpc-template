@@ -1,8 +1,3 @@
-#include <bits/stdc++.h>
-using namespace std;
-using i64 = long long;
-using u64 = unsigned long long;
-
 template <int P>
 struct ntt_base : vector<int> {
     static inline int m, inv_m;
