@@ -10,6 +10,9 @@ disjoint_union_set_rollback.hpp
 segment_tree_lazy.hpp
 - ✅ [submisson](https://atcoder.jp/contests/practice2/submissions/81119641)
 
+segment_tree_line.hpp
+- ✅ [submisson](https://judge.yosupo.jp/submission/420394)
+
 segment_tree_divide.hpp
 - ✅ [submisson](https://www.luogu.com.cn/record/312916761)
 
