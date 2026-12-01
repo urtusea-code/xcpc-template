@@ -16,6 +16,11 @@ segment_tree_line.hpp
 segment_tree_divide.hpp
 - ✅ [submisson](https://www.luogu.com.cn/record/312916761)
 
+## Graph
+
+dinic.hpp
+- ✅ [submisson](https://www.luogu.com.cn/record/313143158)
+
 ## Polynomial
 
 ftt.hpp
@@ -23,3 +28,11 @@ ftt.hpp
 
 ntt.hpp
 - ✅ [submisson](https://atcoder.jp/contests/practice2/submissions/81119714)
+
+## String
+
+trie.hpp
+- ✅ [submisson](https://www.luogu.com.cn/record/313147445)
+
+acam.hpp
+- ✅ [submisson](https://www.luogu.com.cn/record/313151705)
