@@ -1,5 +1,5 @@
 CompileFlags:
   Add: [
     -std=c++20,
-    -include, /home/urtusea/xcpc-template/lib.hpp
+    -include, /home/urtusea/xcpc-template/lib/lib.hpp
   ]
