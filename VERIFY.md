@@ -37,4 +37,4 @@ trie.hpp
 acam.hpp
 - ✅ [submisson](https://www.luogu.com.cn/record/313151705)
 - ✅ [submisson](https://www.luogu.com.cn/record/313530883)
-- ✅ [submisson]()
+- ✅ [submisson](https://www.luogu.com.cn/record/313534837)
