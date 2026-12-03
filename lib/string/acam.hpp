@@ -1,7 +1,7 @@
 template <int N>
 struct acam {
     // clear: acam.cls( acam.lst = 0 );
-    int son[N][26], fail[N], cnt[N], lst;
+    int son[N][26], fail[N], lst;
 
     int nxt(int& p) {
         if (!p) cls(p = ++lst);
@@ -10,12 +10,10 @@ struct acam {
     void cls(int u) {
         memset(son[u], 0, sizeof(son[u]));
         fail[u] = 0;
-        cnt[u] = 0;
     }
     void add(string_view s) {
         int u = 0;
         for (auto c : s) u = nxt(son[u][c - 'a']);
-        cnt[u]++;
     }
     void run() {
         queue<int> q;
