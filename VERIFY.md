@@ -21,6 +21,14 @@ segment_tree_divide.hpp
 dinic.hpp
 - ✅ [submisson](https://www.luogu.com.cn/record/313143158)
 
+## Number Theory
+
+barrett_32.hpp
+- ✅ [submisson](https://www.luogu.com.cn/record/316798237)
+
+barrett_64.hpp
+- ✅ [submisson](https://www.luogu.com.cn/record/316798438)
+
 ## Polynomial
 
 ftt.hpp

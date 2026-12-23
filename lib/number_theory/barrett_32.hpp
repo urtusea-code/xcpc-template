@@ -16,4 +16,7 @@ struct barrett {
     u32 mul(u32 x, u32 y) const {
         return reduce(u64(x) * y);
     }
+    u32 add(u32 x, u32 y) const {
+        return (x += y) >= p ? x - p : x;
+    }
 };
