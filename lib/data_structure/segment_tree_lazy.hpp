@@ -13,7 +13,7 @@ struct segment_tree {
         data[p].cls();
     }
     meta pull(meta lhs, meta rhs) {
-        return meta{max(lhs.val, rhs.val)};
+        // TODO
     }
     void set(int l, int r, auto&& call, int p = 0) {
         if (l + 1 == r) return data[p] = call(l), void();
